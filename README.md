@@ -1,6 +1,8 @@
 COMP 3512 - Assignment 3
+-----------------------------------------------------------------------
 
 Overview
+-----------------------------------------------------------------------
 This project is a REST API build using Node.js and Express. It uses JSON data files containing information about paintings, artists, and galleries.
 
 The API provides endpoints to retrieve and filter paintings, galleries, and artists based on different criteria.
